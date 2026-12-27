@@ -1,0 +1,47 @@
+TRAIN SCRIPT EXIT CODE: 0
+\nMODEL COMPARISON
+                Model  Accuracy  Precision  Recall     F1  ROC_AUC
+        Random Forest    0.9561     0.9589  0.9722 0.9655   0.9944
+Decision Tree (tuned)    0.9211     0.9437  0.9306 0.9371   0.9263
+\nTREE DEPTH / OVERFITTING CHECK
+max_depth  train_accuracy  test_accuracy
+        1        0.923077       0.921053
+        2        0.958242       0.894737
+        3        0.975824       0.938596
+        4        0.986813       0.938596
+        5        0.993407       0.921053
+        8        1.000000       0.912281
+     None        1.000000       0.912281
+\nSaved tables and plots to: /mnt/data/W3D3_Decision_Trees_Random_Forests/outputs
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+
+UNIT TEST EXIT CODE: 0
+
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+test_dataset_has_binary_target (test_practical.TestW3D3Practical.test_dataset_has_binary_target) ... ok
+test_decision_tree_fits_and_predicts (test_practical.TestW3D3Practical.test_decision_tree_fits_and_predicts) ... ok
+test_random_forest_fits_and_predicts (test_practical.TestW3D3Practical.test_random_forest_fits_and_predicts) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.046s
+
+OK
